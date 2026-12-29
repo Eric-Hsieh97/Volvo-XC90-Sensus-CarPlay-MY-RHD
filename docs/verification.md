@@ -1,8 +1,14 @@
 # 文件检查与来源 · Files and provenance
 
-[返回中文步骤](../README.md) · [English steps](../README.en.md) · [Release](https://github.com/Eric-Hsieh97/Volvo-XC90-Sensus-CarPlay-MY-RHD/releases/tag/my-rhd-2026.12.29)
+[返回中文步骤](../README.md) · [English steps](../README.en.md) · [Release](https://github.com/Eric-Hsieh97/Volvo-XC90-Sensus-CarPlay-MY-RHD/releases/tag/my-rhd-2026.12.29-guide.2)
 
 **2026-12-29 · Malaysia · RHD · MY2019 XC90 T8 · Sensus IHU 3.2**
+
+**图解第 2 版 · Illustrated guide, revision 2**　[原版存档 / Previous release](https://github.com/Eric-Hsieh97/Volvo-XC90-Sensus-CarPlay-MY-RHD/releases/tag/my-rhd-2026.12.29)
+
+本次仅更新教程和署名说明，两个 VBF 与原实车包逐字节相同。[Apple Music 照片](quick/xc90-apple-music.jpg)由车主许可用于本教程。商店画面来自 Homebrew 1.6.0 的原版界面和模拟数据，黄色数字标记点击位置。USB 口与操作手势为示意图。
+
+Only the illustrated guide and credit notes changed in the ZIP. Both VBFs match the previous release byte for byte. The owner authorised the Apple Music photograph for this guide. Homebrew 1.6.0 was rendered on the desktop with simulated data and numbered guides. Port and gesture illustrations are schematic.
 
 ## 核对 U 盘 · Check the drive
 
@@ -53,10 +59,10 @@ find /Volumes/XC90USB -iname '*.vbf' -print
 Compare the complete digest for the matching file. If it differs, stop and download the kit again. Matching hashes check file identity. They do not establish vehicle compatibility or safety.
 
 ```text
-502e75570f339587b8966bd15f7de5595bd6aedac7da9631d725adaca0d48e75  XC90-MY-RHD-USB-1.6.0-0.5.1.zip
+80fa842d1a5612bcc6484dc02bef9004eca8ad73bd38d39c251ea03ac31031aa  XC90-MY-RHD-USB-1.6.0-0.5.1-Guide2.zip
 be8c538045a59150fe5088bf8fc7db14c4b82b8b1af366da0eb465ec9c8d3056  USB/Homebrew_v1.6.0.vbf
 ed5c04c1e66553585df02aa870cf1a553e43a89b88941694e0f08c435919f082  USB/CarPlay/CarPlay-Full-0.5.1.vbf
-a822995885a42ee3d59ad7f75bd9ebe3d71af505156c26ace9d27421829ae289  START-HERE.pdf
+2453127264bc8862958244c8d643fd11d8c813f4582ac0b42d03fdbeb4414990  START-HERE.pdf
 f7fcc78beb625b17941a8712f2865668408f731d181ad9176d6b4b5c63e6d728  Credits/CarPlay-Full-0.5.1-with-core.zip
 ```
 
@@ -79,6 +85,8 @@ Get-FileHash -Algorithm SHA256 -Path '.\USB\Homebrew_v1.6.0.vbf', '.\USB\CarPlay
 ```
 
 </details>
+
+[中文详细版](../INSTALL.zh-CN.md) · [Detailed English instructions](../INSTALL.en.md)
 
 ## 实测范围 · Scope of the field test
 
